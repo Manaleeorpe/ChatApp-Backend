@@ -1,9 +1,7 @@
-# ChatApp Backend (Recruiter Overview)
+# ChatApp Backend 
 
 This repository contains the backend service for a real-time chat platform.  
 It demonstrates practical backend engineering skills across API design, authentication, database modeling, and real-time communication.
-
-## Why this project is strong for recruiter review
 
 - **Production-style architecture**: layered structure with `routes -> controllers -> models` for maintainability.
 - **Real-time systems**: WebSocket chat with online/offline presence and typing indicators.
@@ -72,28 +70,6 @@ It demonstrates practical backend engineering skills across API design, authenti
 ## Environment variables
 
 The app supports `.env` (via `godotenv`) plus runtime environment variables.
-
-### Database (choose one style)
-
-**A. Single URL (Railway style)**
-- `MYSQL_URL` (example: `mysql://user:pass@host:3306/dbname`)
-
-**B. Split variables**
-- `MYSQLUSER`
-- `MYSQLPASSWORD`
-- `MYSQLHOST`
-- `MYSQLPORT`
-- `MYSQLDATABASE`
-
-### Google OAuth
-- `GOOGLE_CLIENT_ID`
-- `GOOGLE_CLIENT_SECRET`
-- `RedirectURL` (e.g., `http://localhost:8080/auth/google/callback`)
-- `DashboardURL` (frontend redirect target post-login)
-
-### Runtime
-- `PORT` (optional, default `8080`)
-
 ---
 
 ## Run locally
